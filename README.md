@@ -1,9 +1,5 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Ahmed Abo Zahra, full-stack developer and AI automation builder" width="100%">
-  </picture>
+  <img src="assets/hero-dark.svg" alt="Ahmed Abo Zahra, full-stack developer and AI automation builder" width="100%">
 </div>
 
 <br>
@@ -17,11 +13,7 @@ The part I care about most is the part most AI tools skip: what happens when the
 Three things I built and shipped.
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg">
-    <img src="assets/work-dark.svg" alt="ASO CLO, Easylink and Qalb Zaker" width="100%">
-  </picture>
+  <img src="assets/work-dark.svg" alt="ASO CLO, Easylink and Qalb Zaker" width="100%">
 </div>
 
 <p align="center">
@@ -36,11 +28,7 @@ Three things I built and shipped.
 I built a content pipeline that runs on its own and still asks permission. A model API writes the post and generates the image. Both go to my Telegram as a draft. Then it stops. It publishes only after I approve, on the schedule I set, with no tab open and nothing to click.
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/flow-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/flow-light.svg">
-    <img src="assets/flow-dark.svg" alt="Model writes, Telegram delivers the draft, the pipeline waits for approval, then publishes" width="100%">
-  </picture>
+  <img src="assets/flow-dark.svg" alt="Model writes, Telegram delivers the draft, the pipeline waits for approval, then publishes" width="100%">
 </div>
 
 The waiting is the feature. An automation that publishes whatever a model produces is a liability with a cron job. One that hands a human the final call is something you can leave running.
