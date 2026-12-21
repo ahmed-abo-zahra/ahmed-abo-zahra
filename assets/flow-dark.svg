@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="Human in the loop pipeline: model writes, Telegram delivers, approval gate, publish">
+<title>Human in the loop pipeline</title>
+<g>
+  <line x1="235" y1="102" x2="270" y2="102" stroke="#223044" stroke-width="1.2"/>
+  <line x1="235" y1="102" x2="270" y2="102" stroke="#5EEAD4" stroke-width="1.6" stroke-dasharray="4 8" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <path d="M268 98.5 L275 102 L268 105.5" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g>
+  <line x1="480" y1="102" x2="515" y2="102" stroke="#223044" stroke-width="1.2"/>
+  <line x1="480" y1="102" x2="515" y2="102" stroke="#5EEAD4" stroke-width="1.6" stroke-dasharray="4 8" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <path d="M513 98.5 L520 102 L513 105.5" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g><g>
+  <line x1="725" y1="102" x2="760" y2="102" stroke="#223044" stroke-width="1.2"/>
+  <line x1="725" y1="102" x2="760" y2="102" stroke="#5EEAD4" stroke-width="1.6" stroke-dasharray="4 8" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.1s" repeatCount="indefinite"/>
+  </line>
+  <path d="M758 98.5 L765 102 L758 105.5" fill="none" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g>
+  <rect x="30" y="50" width="205" height="104" rx="13" fill="#0D1421" stroke="#223044" stroke-width="1.2"/>
+  
+  <text x="48" y="72" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="2" fill="#A78BFA">01</text>
+  <text x="48" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E9EFF7">Model API</text>
+  <text x="48" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">writes the post,</text><text x="48" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">generates the image</text>
+</g><g>
+  <rect x="275" y="50" width="205" height="104" rx="13" fill="#0D1421" stroke="#223044" stroke-width="1.2"/>
+  
+  <text x="293" y="72" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="2" fill="#A78BFA">02</text>
+  <text x="293" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E9EFF7">Telegram</text>
+  <text x="293" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">both land on my</text><text x="293" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">phone as a draft</text>
+</g><g>
+  <rect x="520" y="50" width="205" height="104" rx="13" fill="#0D1421" stroke="#5EEAD4" stroke-width="1.8"/>
+  <rect x="520" y="50" width="205" height="104" rx="13" fill="none" stroke="#5EEAD4" stroke-width="1.2"><animate attributeName="opacity" values="0.5;0;0.5" dur="3.4s" repeatCount="indefinite"/></rect>
+  <text x="538" y="72" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="2" fill="#5EEAD4">03</text>
+  <text x="538" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E9EFF7">Approval gate</text>
+  <text x="538" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">the pipeline stops</text><text x="538" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">and waits for me</text>
+</g><g>
+  <rect x="765" y="50" width="205" height="104" rx="13" fill="#0D1421" stroke="#223044" stroke-width="1.2"/>
+  
+  <text x="783" y="72" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="2" fill="#A78BFA">04</text>
+  <text x="783" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#E9EFF7">Publish</text>
+  <text x="783" y="120" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">goes out on schedule,</text><text x="783" y="135" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8A97A8">fully hands off</text>
+</g>
+<text x="500" y="190" text-anchor="middle" font-family="'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="2.4" fill="#5D6B7D">NOTHING PUBLISHES UNTIL I APPROVE IT</text>
+</svg>
